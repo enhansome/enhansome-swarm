@@ -16,10 +16,10 @@
             "language": "Go",
             "license": "Apache-2.0",
             "last_commit": "2026-11-27T13:09:28Z",
-            "open_issues": 104,
+            "open_issues": 105,
             "owner": "docker",
             "repo": "compose",
-            "stars": 38993,
+            "stars": 39088,
             "topics": [
               "docker",
               "docker-compose",
@@ -46,7 +46,7 @@
             "open_issues": 160,
             "owner": "moby",
             "repo": "swarmkit",
-            "stars": 3660,
+            "stars": 3659,
             "topics": []
           },
           "first_seen": "2026-08-28T06:10:57.792Z"
@@ -262,7 +262,7 @@
                 "id": 976664437,
                 "language": "Go",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-28T03:26:47Z",
+                "last_commit": "2026-11-30T03:32:49Z",
                 "open_issues": 12,
                 "owner": "Eldara-Tech",
                 "repo": "swarmcli",
@@ -329,11 +329,11 @@
                 "id": 830615327,
                 "language": "Go",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-28T09:55:33Z",
-                "open_issues": 18,
+                "last_commit": "2026-11-29T23:32:11Z",
+                "open_issues": 20,
                 "owner": "kimdre",
                 "repo": "doco-cd",
-                "stars": 1828,
+                "stars": 1829,
                 "topics": [
                   "continuous-delivery",
                   "continuous-deployment",
@@ -424,7 +424,7 @@
                 "open_issues": 40,
                 "owner": "m-adawi",
                 "repo": "swarm-cd",
-                "stars": 195,
+                "stars": 196,
                 "topics": []
               },
               "first_seen": "2026-08-28T06:10:57.792Z"
@@ -652,11 +652,11 @@
                 "id": 327859577,
                 "language": "Go",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-27T09:26:35Z",
+                "last_commit": "2026-11-30T02:33:48Z",
                 "open_issues": 259,
                 "owner": "juicedata",
                 "repo": "juicefs",
-                "stars": 14794,
+                "stars": 14797,
                 "topics": [
                   "bigdata",
                   "cloud-native",
@@ -687,7 +687,7 @@
                 "language": "Go",
                 "license": "Apache-2.0",
                 "last_commit": "2026-11-27T09:41:01Z",
-                "open_issues": 129,
+                "open_issues": 128,
                 "owner": "ceph",
                 "repo": "ceph-csi",
                 "stars": 1585,
@@ -844,10 +844,10 @@
                 "language": "Go",
                 "license": "MIT",
                 "last_commit": "2026-11-27T14:50:07Z",
-                "open_issues": 1027,
+                "open_issues": 1031,
                 "owner": "traefik",
                 "repo": "traefik",
-                "stars": 65795,
+                "stars": 65825,
                 "topics": [
                   "consul",
                   "docker",
@@ -883,7 +883,7 @@
                 "open_issues": 52,
                 "owner": "lucaslorentz",
                 "repo": "caddy-docker-proxy",
-                "stars": 4767,
+                "stars": 4769,
                 "topics": []
               },
               "first_seen": "2026-08-28T06:10:57.792Z"
@@ -904,7 +904,7 @@
                 "open_issues": 206,
                 "owner": "moby",
                 "repo": "libnetwork",
-                "stars": 2206,
+                "stars": 2207,
                 "topics": []
               },
               "first_seen": "2026-08-28T06:10:57.792Z"
@@ -1141,7 +1141,7 @@
             "open_issues": 440,
             "owner": "docker",
             "repo": "awesome-compose",
-            "stars": 46785,
+            "stars": 46793,
             "topics": [
               "awesome",
               "awesome-list",
@@ -1163,10 +1163,10 @@
             "language": null,
             "license": "Apache-2.0",
             "last_commit": "2026-11-26T13:56:23Z",
-            "open_issues": 102,
+            "open_issues": 103,
             "owner": "veggiemonk",
             "repo": "awesome-docker",
-            "stars": 37311,
+            "stars": 37315,
             "topics": [
               "awesome",
               "awesome-list",
@@ -1195,7 +1195,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T03:05:52.053Z",
+    "last_updated": "2026-11-30T03:32:52.195Z",
     "original_repository_info": {
       "archived": false,
       "description": "All the awesome tools, docs, and training on Docker and Mirantis Swarm Mode (SwarmKit)",
